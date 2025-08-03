@@ -62,7 +62,7 @@
 
 <h4 class="mt-20">CONTRATO DE INSCRIPCIÓN</h4>
 
-<p>Este documento, denominado "Contrato", es suscrito entre la ACADEMIA DE MODELAJE, en adelante conocida como "MV MODELS", y el/la representante legal de la estudiante …………………………………………</p>
+<p>Este documento, denominado "Contrato", es suscrito entre la ACADEMIA DE MODELAJE, en adelante conocida como "MV MODELS", y el/la representante legal de la estudiante ………………………………………… {{ $enrollment->userDetail->first_name }} {{ $enrollment->userDetail->last_name }} </p>
 
 <p><strong>Cédula de identidad:</strong> ................................</p>
 <p><strong>Celular:</strong> ………………………………….</p>
