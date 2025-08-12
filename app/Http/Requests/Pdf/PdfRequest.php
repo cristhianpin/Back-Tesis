@@ -9,17 +9,13 @@ use Illuminate\Foundation\Http\FormRequest;
  */
 class PdfRequest extends FormRequest
 {
-    /**
-     * Determina si el usuario está autorizado para hacer esta solicitud.
-     */
+    
     public function authorize(): bool
     {
         return true;
     }
 
-    /**
-     * Reglas de validación para la solicitud.
-     */
+
     public function rules(): array
     {
         return [
